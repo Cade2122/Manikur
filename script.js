@@ -10,7 +10,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     });
 });
 
-// Маска телефона и валидация формы
+// Маска телефона с поддержкой мобильных клавиатур
 const phoneInput = document.getElementById('phone');
 if (phoneInput) {
     phoneInput.addEventListener('input', function(e) {
@@ -47,7 +47,6 @@ function validateForm() {
     const phone = document.getElementById('phone');
     const service = document.getElementById('service');
 
-    // Имя
     if (!name.value.trim()) {
         showError(name, 'Введите имя');
         isValid = false;
@@ -55,16 +54,14 @@ function validateForm() {
         clearError(name);
     }
 
-    // Телефон (должен содержать 10 цифр после +7)
     const phoneDigits = phone.value.replace(/\D/g, '');
-    if (phoneDigits.length !== 11) { // +7 и 10 цифр
+    if (phoneDigits.length !== 11) {
         showError(phone, 'Введите корректный номер (10 цифр)');
         isValid = false;
     } else {
         clearError(phone);
     }
 
-    // Услуга
     if (!service.value) {
         showError(service, 'Выберите услугу');
         isValid = false;
@@ -80,8 +77,7 @@ if (form) {
         e.preventDefault();
         if (!validateForm()) return;
 
-        // Здесь можно отправить данные на сервер через fetch
-        // Пока просто имитация
+        // Имитация отправки (можно заменить на fetch)
         notificationMessage.textContent = 'Спасибо! Я свяжусь с вами в ближайшее время.';
         notification.classList.add('show');
         form.reset();
@@ -115,7 +111,7 @@ if (scrollBtn) {
     });
 }
 
-// Анимация появления при скролле (Intersection Observer)
+// Анимация появления при скролле
 const animatedElements = document.querySelectorAll('.service-card, .gallery-item, .testimonial-card, .about-content, .hero-content');
 animatedElements.forEach(el => el.classList.add('fade-in'));
 
@@ -125,7 +121,7 @@ const observer = new IntersectionObserver((entries) => {
             entry.target.classList.add('visible');
         }
     });
-}, { threshold: 0.1 });
+}, { threshold: 0.1, rootMargin: '50px' });
 
 animatedElements.forEach(el => observer.observe(el));
 
@@ -139,7 +135,27 @@ document.addEventListener('click', (e) => {
     }
 });
 
-// Ленивая загрузка iframe карты (можно и так, но для уверенности)
+// Свайп для закрытия мобильного меню
+let touchStartX = 0;
+let touchEndX = 0;
+const menuCheckbox = document.getElementById('menu-toggle');
+const nav = document.querySelector('nav ul');
+
+if (nav) {
+    nav.addEventListener('touchstart', (e) => {
+        touchStartX = e.changedTouches[0].screenX;
+    }, { passive: true });
+
+    nav.addEventListener('touchend', (e) => {
+        touchEndX = e.changedTouches[0].screenX;
+        if (touchStartX - touchEndX > 50 && menuCheckbox.checked) {
+            // свайп влево
+            menuCheckbox.checked = false;
+        }
+    }, { passive: true });
+}
+
+// Ленивая загрузка iframe карты (дублирование на всякий случай)
 const mapIframe = document.querySelector('.map-container iframe');
 if (mapIframe) {
     mapIframe.setAttribute('loading', 'lazy');

@@ -1,0 +1,11 @@
+{
+  "name": "manicure-site",
+  "version": "1.0.0",
+  "description": "Сайт мастера маникюра Марии",
+  "scripts": {
+    "start": "npx serve"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
