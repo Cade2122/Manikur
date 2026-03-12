@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мария Маникюр | Студия красоты в Москве</title>
+    <meta name="description" content="Маникюр от Марии: качественные покрытия, дизайн, наращивание. Уютная студия в центре Москвы. Запись онлайн.">
+    <meta name="keywords" content="маникюр, наращивание ногтей, дизайн ногтей, гель-лак, Москва, мастер маникюра">
+    <meta name="author" content="Мария">
+    <!-- Open Graph -->
+    <meta property="og:title" content="Мария Маникюр | Студия красоты">
+    <meta property="og:description" content="Качественный маникюр и дизайн ногтей. Записывайся онлайн!">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1607779097040-26e80aa78e66?w=1200">
+    <meta property="og:url" content="https://maria-nail.ru">
+    <meta property="og:type" content="website">
+    <!-- Preconnect для шрифтов и иконок -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="container header-content">
+        <div class="logo">
+            <h1>Nail Studio Maria</h1>
+            <span>мастер маникюра</span>
+        </div>
+
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="burger" aria-label="Открыть меню"><i class="fas fa-bars"></i></label>
+
+        <nav aria-label="Основное меню">
+            <ul>
+                <li><a href="#home">Главная</a></li>
+                <li><a href="#about">Обо мне</a></li>
+                <li><a href="#services">Услуги</a></li>
+                <li><a href="#portfolio">Портфолио</a></li>
+                <li><a href="#testimonials">Отзывы</a></li>
+                <li><a href="#contact">Контакты</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <!-- Hero секция -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Маникюр, который тебя вдохновляет</h2>
+                <p>Опытный мастер Мария создаст идеальный образ для ваших рук. Индивидуальный подход и трендовый дизайн.</p>
+                <a href="#contact" class="btn">Записаться онлайн</a>
+                <a href="#portfolio" class="btn btn-outline">Смотреть работы</a>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1607779097040-26e80aa78e66?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                     srcset="https://images.unsplash.com/photo-1607779097040-26e80aa78e66?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80 400w,
+                             https://images.unsplash.com/photo-1607779097040-26e80aa78e66?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80 800w,
+                             https://images.unsplash.com/photo-1607779097040-26e80aa78e66?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80 1200w"
+                     sizes="(max-width: 600px) 400px, (max-width: 1200px) 800px, 1200px"
+                     alt="Красивый маникюр с розовым дизайном"
+                     width="800" height="533"
+                     loading="eager">
+            </div>
+        </div>
+    </section>
+
+    <!-- О себе -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">Мария — ваш мастер красоты</h2>
+            <div class="about-content">
+                <div class="about-img">
+                    <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                         alt="Мария за работой"
+                         width="600" height="400"
+                         loading="lazy">
+                </div>
+                <div class="about-text">
+                    <h3>Привет, я Мария!</h3>
+                    <p>Я занимаюсь маникюром более 7 лет. За моими плечами сотни довольных клиентов и множество курсов повышения квалификации. Я люблю своё дело и вкладываю душу в каждый дизайн. Для меня важно не только качество покрытия, но и ваше настроение, уютная атмосфера и безопасность.</p>
+                    <p>Использую только премиальные материалы (IBD, Kodi, Luxio) и строго соблюдаю стерилизацию инструментов. Работаю в собственной уютной студии в центре города.</p>
+                    <div class="signature">С любовью, Мария</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Услуги -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Мои услуги</h2>
+            <p class="section-subtitle">Выберите то, что идеально подходит именно вам</p>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon" aria-hidden="true"><i class="fas fa-hand-sparkles"></i></div>
+                    <h3>Маникюр + покрытие</h3>
+                    <p>Классический/аппаратный маникюр с покрытием гель-лак (однотон)</p>
+                    <span class="price">2500 ₽</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon" aria-hidden="true"><i class="fas fa-paint-brush"></i></div>
+                    <h3>Дизайн ногтей</h3>
+                    <p>Рисунки, стразы, втирка, фольга — любой сложности</p>
+                    <span class="price">от 500 ₽</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon" aria-hidden="true"><i class="fas fa-ruler"></i></div>
+                    <h3>Наращивание</h3>
+                    <p>Наращивание ногтей любой формы и длины</p>
+                    <span class="price">3200 ₽</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon" aria-hidden="true"><i class="fas fa-spa"></i></div>
+                    <h3>SPA-уход</h3>
+                    <p>Парафинотерапия, массаж, укрепление ногтей</p>
+                    <span class="price">1500 ₽</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Портфолио -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title">Мои работы</h2>
+            <p class="section-subtitle">Каждая работа создана с любовью и вниманием к деталям</p>
+            <div class="gallery">
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1599305445671-ac291c95aaa9?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Маникюр с френчем" loading="lazy" width="600" height="800"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1610992015636-5c2c8e5c6b9f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Яркий дизайн с цветами" loading="lazy" width="600" height="800"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Нюдовый маникюр" loading="lazy" width="600" height="800"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1583258292688-d0213dc5a3a8?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Маникюр с блестками" loading="lazy" width="600" height="800"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1619057868502-8b8c9fd5a05a?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Красный маникюр" loading="lazy" width="600" height="800"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Дизайн с геометрией" loading="lazy" width="600" height="800"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Отзывы -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <h2 class="section-title">Отзывы клиентов</h2>
+            <p class="section-subtitle">Что говорят те, кто уже доверил свои ручки Марии</p>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <i class="fas fa-quote-left" aria-hidden="true"></i>
+                    <p>Мария — настоящий профессионал! Маникюр держится три недели, дизайн точь-в-точь как хотела. Очень уютная студия и приятное общение. Обязательно приду ещё!</p>
+                    <div class="client">— Екатерина</div>
+                </div>
+                <div class="testimonial-card">
+                    <i class="fas fa-quote-left" aria-hidden="true"></i>
+                    <p>Искала мастера для сложного дизайна с росписью. Мария справилась блестяще! Руки выглядят дорого и ухоженно. Спасибо за красоту!</p>
+                    <div class="client">— Анастасия</div>
+                </div>
+                <div class="testimonial-card">
+                    <i class="fas fa-quote-left" aria-hidden="true"></i>
+                    <p>Очень аккуратный и бережный мастер. Внимательна к пожеланиям, даёт полезные советы по уходу. Рекомендую всем!</p>
+                    <div class="client">— Ольга</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты и форма записи + карта -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Запишитесь на процедуру</h2>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h3>Контакты</h3>
+                    <p><i class="fas fa-map-marker-alt" aria-hidden="true"></i> г. Москва, ул. Тверская, 15 (студия "Розовый слон")</p>
+                    <p><i class="fas fa-phone" aria-hidden="true"></i> <a href="tel:+79991234567" style="color: inherit;">+7 (999) 123-45-67</a></p>
+                    <p><i class="fas fa-envelope" aria-hidden="true"></i> <a href="mailto:maria.nail@studio.ru" style="color: inherit;">maria.nail@studio.ru</a></p>
+                    <p><i class="fas fa-clock" aria-hidden="true"></i> Вт-Вс: 10:00 – 21:00, Пн: выходной</p>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="VK"><i class="fab fa-vk"></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="appointment-form" novalidate>
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Ваше имя" required aria-required="true">
+                            <div class="error-message" id="name-error"></div>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" placeholder="Номер телефона" required aria-required="true">
+                            <div class="error-message" id="phone-error"></div>
+                        </div>
+                        <div class="form-group">
+                            <select id="service" required aria-required="true">
+                                <option value="" disabled selected>Выберите услугу</option>
+                                <option>Маникюр + покрытие</option>
+                                <option>Дизайн ногтей</option>
+                                <option>Наращивание</option>
+                                <option>SPA-уход</option>
+                            </select>
+                            <div class="error-message" id="service-error"></div>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" placeholder="Ваши пожелания или удобная дата/время"></textarea>
+                        </div>
+                        <button type="submit" class="btn">Отправить заявку</button>
+                    </form>
+                </div>
+            </div>
+            <!-- Карта -->
+            <div class="map-container" style="margin-top: 50px;">
+                <iframe src="https://yandex.ru/map-widget/v1/?um=constructor%3Abfa1c9c1d5b3c7c8e9f0a1b2c3d4e5f6g7h8i9j0k&source=constructor" 
+                        width="100%" height="400" style="border:0; border-radius: 20px;" 
+                        allowfullscreen="" loading="lazy" 
+                        title="Карта проезда к студии Марии"></iframe>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="container">
+        <p>© 2025 Nail Studio Мария. Все права защищены.</p>
+    </div>
+</footer>
+
+<!-- Кнопка "Наверх" -->
+<button id="scrollToTop" class="scroll-top" aria-label="Наверх"><i class="fas fa-chevron-up"></i></button>
+
+<!-- Уведомление об отправке -->
+<div class="notification" id="notification" role="alert">
+    <span id="notification-message">Спасибо! Я свяжусь с вами в ближайшее время.</span>
+    <button class="close-notification" aria-label="Закрыть">&times;</button>
+</div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
